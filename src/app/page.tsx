@@ -12,8 +12,8 @@ export default function HomePage() {
             Foundation ready.
           </h1>
           <p className="text-base leading-7 text-zinc-600">
-            The project structure is ready for your content, sections, and visual
-            direction.
+            The project structure is ready for your content, sections, and
+            visual direction.
           </p>
         </div>
       </main>
