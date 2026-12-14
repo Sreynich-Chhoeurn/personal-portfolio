@@ -56,34 +56,48 @@
 
 .contact-layout {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  max-width: 1060px;
+  grid-template-columns: minmax(320px, 0.85fr) minmax(0, 1.15fr);
+  max-width: 1080px;
   margin-inline: auto;
-  gap: 22px;
+  gap: 18px;
 }
 
 .contact-availability-card,
 .contact-connect-card {
   min-height: 100%;
   padding: clamp(28px, 4vw, 42px);
-  border: 1px solid var(--portfolio-line);
   border-radius: 24px;
 }
 
 .contact-availability-card {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(145deg, #00aa9812, #00aa9802 64%), var(--portfolio-surface);
+  background:
+    radial-gradient(circle at 110% -10%, #31d7c33d, transparent 42%),
+    linear-gradient(145deg, #082d49, #0c1d37 70%);
+  box-shadow: 0 22px 48px #06213d22;
 }
 
 .contact-availability-card::after {
   position: absolute;
-  right: -72px;
-  bottom: -72px;
-  width: 200px;
-  height: 200px;
-  border: 24px solid #00aa980b;
+  right: -78px;
+  bottom: -78px;
+  width: 220px;
+  height: 220px;
+  border: 1px solid #78f4e542;
   border-radius: 50%;
+  box-shadow: 0 0 0 28px #78f4e50a, 0 0 0 56px #78f4e505;
+  content: "";
+}
+
+.contact-availability-card::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 104px;
+  border-radius: 0 0 6px 0;
+  background: #63ead8;
   content: "";
 }
 
@@ -93,12 +107,17 @@
   width: 52px;
   height: 52px;
   place-items: center;
-  border-radius: 16px;
+  border-radius: 15px;
   color: var(--portfolio-teal);
   background: #00aa9812;
 }
 
-.contact-availability-card .contact-card-label { margin-top: 26px; }
+.contact-availability-card .contact-card-label {
+  position: relative;
+  z-index: 1;
+  margin-top: 26px;
+  color: #63ead8;
+}
 
 .contact-availability-card h3,
 .contact-connect-card h3 {
@@ -108,12 +127,19 @@
   line-height: 1.25;
 }
 
+.contact-availability-card h3 {
+  max-width: 330px;
+  font-size: clamp(28px, 3vw, 36px);
+  letter-spacing: -0.035em;
+  color: #fff;
+}
+
 .contact-availability-card > p:not(.contact-card-label) {
   position: relative;
   z-index: 1;
   max-width: 440px;
   margin-top: 16px;
-  color: var(--portfolio-muted);
+  color: #c2d3e4;
   font-size: 15px;
   line-height: 1.75;
 }
@@ -122,8 +148,8 @@
   position: relative;
   z-index: 1;
   display: grid;
-  gap: 10px;
-  margin-top: 28px;
+  gap: 0;
+  margin-top: 26px;
   padding: 0;
   list-style: none;
 }
@@ -132,7 +158,10 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  color: var(--portfolio-ink);
+  min-height: 38px;
+  padding: 8px 0;
+  border-top: 1px solid #ffffff1c;
+  color: #f1f8ff;
   font-size: 14px;
   font-weight: 600;
 }
@@ -142,14 +171,15 @@
   height: 7px;
   flex-shrink: 0;
   border-radius: 50%;
-  background: var(--portfolio-teal);
-  box-shadow: 0 0 0 5px #00aa9810;
+  background: #63ead8;
+  box-shadow: 0 0 0 5px #63ead812;
   content: "";
 }
 
 .contact-connect-card {
+  border: 1px solid var(--portfolio-line);
   background: var(--portfolio-surface);
-  box-shadow: 0 16px 40px #0b25400a;
+  box-shadow: 0 16px 38px #0b25400a;
 }
 
 .contact-connect-heading {
@@ -168,7 +198,7 @@
 
 .contact-details {
   display: grid;
-  gap: 2px;
+  gap: 0;
   margin-top: 29px;
 }
 
@@ -176,8 +206,9 @@
   display: grid;
   grid-template-columns: minmax(140px, 0.7fr) minmax(0, 1.3fr);
   gap: 18px;
-  padding: 17px 0;
+  padding: 18px 0;
   border-top: 1px solid var(--portfolio-line);
+  transition: color 0.2s ease;
 }
 
 .contact-details > div:last-child { border-bottom: 1px solid var(--portfolio-line); }
@@ -203,6 +234,7 @@
 
 .contact-socials { margin-top: 26px; }
 
+
 .contact-socials > p {
   color: var(--portfolio-ink);
   font-size: 13px;
@@ -222,12 +254,12 @@
   gap: 8px;
   padding: 10px 13px;
   border: 1px solid var(--portfolio-line);
-  border-radius: 12px;
+  border-radius: 14px;
   color: var(--portfolio-ink);
   background: var(--portfolio-soft);
   font-size: 13px;
   font-weight: 600;
-  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .contact-socials a svg:last-child { color: var(--portfolio-muted); }
@@ -247,9 +279,14 @@ html[lang="km"] .contact-availability-card h3,
 html[lang="km"] .contact-connect-card h3 { line-height: 1.6; }
 
 @media (hover: hover) {
+  .contact-detail-item:hover {
+    color: var(--portfolio-teal);
+  }
+
   .contact-socials a:hover {
     border-color: #00aa9850;
     color: var(--portfolio-teal);
+    box-shadow: 0 8px 18px #0b25400c;
     transform: translateY(-2px);
   }
 }

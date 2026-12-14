@@ -55,7 +55,7 @@ const About = () => {
     },
     {
       year: "2026",
-      title: "Full-Stack Developer at KD Global Management",
+      title: "Junior Full-Stack Developer at KD Global Management",
       description:
         "Developing and maintaining front-end and back-end web applications using modern technologies.",
     },
@@ -140,12 +140,12 @@ const About = () => {
             </h3>
             <p className="about-role">
               <Code2 size={25} aria-hidden="true" />
-              {t("Full-Stack Developer")}
+              {t("Junior Full-Stack Developer")}
             </p>
             <div className="about-story">
               <p>
                 {t(
-                  "As a Gen Z full-stack developer, I enjoy turning complex requirements into clear, practical digital solutions. My interest in technology began in high school and continues to motivate me to learn, experiment, and improve.",
+                  "As a Gen Z junior full-stack developer, I enjoy turning complex requirements into clear, practical digital solutions. My interest in technology began in high school and continues to motivate me to learn, experiment, and improve.",
                 )}
               </p>
               <p>
@@ -223,7 +223,7 @@ const About = () => {
               <Briefcase size={23} aria-hidden="true" />
               <div>
                 <span>{t("Current role")}</span>
-                <strong>{t("Full-Stack Developer")}</strong>
+                <strong>{t("Junior Full-Stack Developer")}</strong>
                 <p>KD Global Management</p>
               </div>
             </div>

@@ -131,6 +131,8 @@ export const khmer: Record<string, string> = {
   "Hi, I'm": "សួស្តី! ខ្ញុំឈ្មោះ",
   "A passionate": "ខ្ញុំជា",
   "Gen Z Full-Stack Developer": "អ្នកអភិវឌ្ឍ Full-Stack ជំនាន់ Gen Z",
+  "Gen Z Junior Full-Stack Developer":
+    "អ្នកអភិវឌ្ឍ Full-Stack កម្រិត Junior ជំនាន់ Gen Z",
   "building modern, reliable, and well-tested web applications":
     "ដែលបង្កើតកម្មវិធីគេហទំព័រទំនើប មានភាពទុកចិត្តបាន និងធ្វើតេស្តបានល្អ",
   "Explore Projects": "មើលគម្រោង",
@@ -262,8 +264,13 @@ export const khmer: Record<string, string> = {
   "Cloud Hosting – WordPress Deployment": "ការបង្ហោះ WordPress លើ Cloud",
   "Deployed and customized WordPress websites on cloud hosting, ensuring smooth performance and usability.":
     "ដាក់ឱ្យដំណើរការ និងកែសម្រួលគេហទំព័រ WordPress លើ Cloud ដើម្បីឱ្យដំណើរការរលូន និងងាយស្រួលប្រើ។",
+  "Vercel Deployment & Hosting": "ការដាក់ឱ្យដំណើរការ និងបង្ហោះជាមួយ Vercel",
+  "Deployed personal web projects to Vercel, connecting GitHub repositories and checking production builds for reliable public access.":
+    "ដាក់ឱ្យដំណើរការគម្រោងគេហទំព័រផ្ទាល់ខ្លួនទៅ Vercel ដោយភ្ជាប់ GitHub និងពិនិត្យការបង្កើតសម្រាប់ការចូលប្រើជាសាធារណៈដែលអាចទុកចិត្តបាន។",
   "A complete studio management system for models, appointments, campaigns, and performance.":
     "ប្រព័ន្ធគ្រប់គ្រងស្ទូឌីយោពេញលេញ សម្រាប់គ្រប់គ្រងតារាម៉ូដែល ការណាត់ជួប យុទ្ធនាការ និងការវាយតម្លៃលទ្ធផល។",
+  "A healthcare aesthetic clinic management system for appointments, patient care, and clinic insights.":
+    "ប្រព័ន្ធគ្រប់គ្រងគ្លីនិកសម្រស់ សម្រាប់ការណាត់ជួប ការថែទាំអតិថិជន និងទិន្នន័យគ្លីនិក។",
   "National Internet Goverment Forum 2025": "វេទិកាជាតិអភិបាលកិច្ចអ៊ីនធឺណិត ឆ្នាំ២០២៥",
   "The Cambodia IGF website promotes open and inclusive dialogue on internet governance and digital policy in Cambodia.":
     "គេហទំព័រ Cambodia IGF លើកកម្ពស់កិច្ចសន្ទនាបើកចំហ និងការចូលរួមរបស់គ្រប់ភាគី អំពីអភិបាលកិច្ចអ៊ីនធឺណិត និងគោលនយោបាយឌីជីថលនៅកម្ពុជា។",
@@ -272,6 +279,11 @@ export const khmer: Record<string, string> = {
   "Download PDF": "ទាញយក PDF",
   "Full-Stack Developer": "អ្នកអភិវឌ្ឍ Full-Stack",
   "Full Stack Developer": "អ្នកអភិវឌ្ឍ Full-Stack",
+  "Junior Full-Stack Developer": "អ្នកអភិវឌ្ឍ Full-Stack កម្រិត Junior",
+  "Junior Full-Stack Developer at KD Global Management":
+    "អ្នកអភិវឌ្ឍ Full-Stack កម្រិត Junior នៅ KD Global Management",
+  "As a Gen Z junior full-stack developer, I enjoy turning complex requirements into clear, practical digital solutions. My interest in technology began in high school and continues to motivate me to learn, experiment, and improve.":
+    "ក្នុងនាមជាអ្នកអភិវឌ្ឍ Full-Stack កម្រិត Junior ជំនាន់ Gen Z ខ្ញុំចូលចិត្តបម្លែងតម្រូវការស្មុគស្មាញទៅជាដំណោះស្រាយឌីជីថលដែលច្បាស់លាស់ និងអាចប្រើបានជាក់ស្តែង។ ចំណាប់អារម្មណ៍លើបច្ចេកវិទ្យារបស់ខ្ញុំបានចាប់ផ្តើមពីវិទ្យាល័យ ហើយនៅតែជំរុញឱ្យខ្ញុំរៀន សាកល្បង និងកែលម្អខ្លួនជានិច្ច។",
   "Component-based user interface development":
     "ការអភិវឌ្ឍផ្ទៃប្រើប្រាស់តាមរយៈសមាសភាគ",
   "Accessible React component library":
@@ -363,6 +375,18 @@ export const khmer: Record<string, string> = {
   "Used GitHub for version control and smooth team collaboration":
     "ប្រើ GitHub សម្រាប់គ្រប់គ្រងកំណែ និងសហការជាក្រុមយ៉ាងរលូន",
   "Vibe Coder | Personal Project": "អ្នកសរសេរកូដដោយជំនួយ AI | គម្រោងផ្ទាល់ខ្លួន",
+  "Front-End Developer | Personal Project": "អ្នកអភិវឌ្ឍ Front-End | គម្រោងផ្ទាល់ខ្លួន",
+  "Junior Full-Stack Developer | Personal Project":
+    "អ្នកអភិវឌ្ឍ Full-Stack កម្រិត Junior | គម្រោងផ្ទាល់ខ្លួន",
+  "Personal Project": "គម្រោងផ្ទាល់ខ្លួន",
+  "Designed and developed a responsive bilingual portfolio with light and dark themes, accessible navigation, and project filtering.":
+    "រចនា និងអភិវឌ្ឍគេហទំព័របង្ហាញស្នាដៃពីរភាសា ដែលសម្របតាមអេក្រង់ មានរបៀបពន្លឺ និងងងឹត ការរុករកងាយស្រួល និងការតម្រៀបគម្រោង។",
+  "Built a responsive bilingual portfolio with light and dark themes, accessible navigation, and project filtering.":
+    "បង្កើតគេហទំព័របង្ហាញស្នាដៃពីរភាសា ដែលសម្របតាមអេក្រង់ មានរបៀបពន្លឺ និងងងឹត ការរុករកងាយស្រួល និងការតម្រៀបគម្រោង។",
+  "Created professional project cover visuals and structured project details to present technical work clearly.":
+    "បង្កើតរូបភាពគម្របគម្រោងបែបវិជ្ជាជីវៈ និងរៀបចំព័ត៌មានលម្អិតគម្រោង ដើម្បីបង្ហាញស្នាដៃបច្ចេកទេសឱ្យច្បាស់លាស់។",
+  "Deployed the portfolio to Vercel through GitHub and verified the production build for public access.":
+    "ដាក់ឱ្យគេហទំព័របង្ហាញស្នាដៃដំណើរការលើ Vercel តាមរយៈ GitHub និងពិនិត្យការបង្កើតសម្រាប់ការចូលប្រើជាសាធារណៈ។",
   "Enhanced content clarity and engagement with ChatGPT.":
     "កែលម្អមាតិកាឱ្យច្បាស់លាស់ និងទាក់ទាញដោយប្រើ ChatGPT។",
   "Developed and managed content using Bolt": "បង្កើត និងគ្រប់គ្រងមាតិកាដោយប្រើ Bolt",

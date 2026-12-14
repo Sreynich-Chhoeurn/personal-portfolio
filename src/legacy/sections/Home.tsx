@@ -69,7 +69,7 @@ const Home = () => {
               </span>
             </h1>
             <p className="hero-role">
-              <strong>{t("Gen Z Full-Stack Developer")}</strong>{" "}
+              <strong>{t("Gen Z Junior Full-Stack Developer")}</strong>{" "}
               {t("building modern, reliable, and well-tested web applications")}
             </p>
             <p className="hero-description">

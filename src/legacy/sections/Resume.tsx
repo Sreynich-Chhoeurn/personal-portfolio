@@ -54,7 +54,7 @@ export default function Resume() {
                 </span>
               </div>
               <h3>{t("Sreynich Chhoeurn")}</h3>
-              <p className="resume-role">{t("Full-Stack Developer")}</p>
+              <p className="resume-role">{t("Junior Full-Stack Developer")}</p>
               <ul className="resume-contact">
                 <li>
                   <Mail size={16} aria-hidden="true" />
@@ -234,7 +234,7 @@ const experience: {
 }[] = [
   {
     title: "KD Capital Co., Ltd",
-    role: "Full-Stack Developer",
+    role: "Junior Full-Stack Developer",
     technology:
       "Next.js, React, TypeScript, Material UI, Node.js, Express, PHP, Laravel, PostgreSQL, Sequelize",
     period: "16 Feb 2026 - 31 Dec 2026",
@@ -275,7 +275,7 @@ const experience: {
   },
   {
     title: "Virtual Company 1 (VC1) - POS System",
-    role: "Full Stack Developer",
+    role: "Junior Full-Stack Developer",
     technology:
       "PHP, MySQL, HTML, CSS, JavaScript, AWS EC2",
     period: "25 Feb 2025 - 02 May 2025",
@@ -324,11 +324,13 @@ const experience: {
   {
     title: "Portfolio Website",
     role: "Vibe Coder | Personal Project",
-    technology: "React, Tailwind CSS, Framer Motion, ChatGPT, Bolt",
-    location: "Passerelles Numériques Cambodia",
+    technology:
+      "Next.js, React, TypeScript, CSS, Framer Motion, GitHub, Vercel",
+    location: "Personal Project",
     achievements: [
-      "Enhanced content clarity and engagement with ChatGPT.",
-      "Developed and managed content using Bolt",
+      "Built a responsive bilingual portfolio with light and dark themes, accessible navigation, and project filtering.",
+      "Created professional project cover visuals and structured project details to present technical work clearly.",
+      "Deployed the portfolio to Vercel through GitHub and verified the production build for public access.",
     ],
   },
 ];

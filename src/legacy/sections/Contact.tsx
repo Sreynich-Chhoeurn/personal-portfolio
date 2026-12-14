@@ -41,7 +41,7 @@ export default function Contact() {
         <div className="contact-layout">
           <article className="contact-availability-card">
             <span className="contact-availability-icon"><CheckCircle2 size={25} aria-hidden="true" /></span>
-            <p className="contact-card-label">{t("Availability")}</p>
+            <p className="contact-card-label">{t("Open to new opportunities")}</p>
             <h3>{t("Open to new opportunities")}</h3>
             <p>{t("I am available for full-stack web development roles, thoughtful collaborations, and projects that create real value.")}</p>
             <ul className="contact-highlights">
@@ -62,15 +62,15 @@ export default function Contact() {
             </div>
 
             <dl className="contact-details">
-              <div>
+              <div className="contact-detail-item">
                 <dt><Mail size={18} aria-hidden="true" />{t("Email")}</dt>
                 <dd>{contactEmail}</dd>
               </div>
-              <div>
+              <div className="contact-detail-item">
                 <dt><Phone size={18} aria-hidden="true" />{t("Phone")}</dt>
                 <dd>{t("Available Upon Request")}</dd>
               </div>
-              <div>
+              <div className="contact-detail-item">
                 <dt><MapPin size={18} aria-hidden="true" />{t("Location")}</dt>
                 <dd>{t("Phnom Penh, Cambodia")}</dd>
               </div>

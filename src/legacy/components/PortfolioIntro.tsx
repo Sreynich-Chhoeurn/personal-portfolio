@@ -65,7 +65,7 @@ export default function PortfolioIntro() {
       <div className="portfolio-intro-copy">
         <p className="portfolio-intro-kicker">Hello, I&apos;m</p>
         <h1>Sreynich Chhoeurn</h1>
-        <p className="portfolio-intro-role">Full-Stack Developer</p>
+        <p className="portfolio-intro-role">Junior Full-Stack Developer</p>
         <p className="portfolio-intro-summary">
           Building thoughtful digital experiences with clarity and care.
         </p>
