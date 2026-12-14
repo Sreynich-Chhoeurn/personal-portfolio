@@ -1,0 +1,11 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#050816"/>
+  <circle cx="230" cy="144" r="180" fill="#3B82F6" fill-opacity="0.18"/>
+  <circle cx="1030" cy="164" r="160" fill="#06B6D4" fill-opacity="0.12"/>
+  <rect x="80" y="74" width="1040" height="482" rx="40" fill="#111827" stroke="rgba(255,255,255,0.08)"/>
+  <text x="130" y="240" fill="#06B6D4" font-size="22" font-family="Arial, sans-serif" letter-spacing="8">FULL STACK DEVELOPER</text>
+  <text x="130" y="332" fill="#F8FAFC" font-size="74" font-family="Arial, sans-serif" font-weight="700">Alex Carter</text>
+  <text x="130" y="404" fill="#94A3B8" font-size="30" font-family="Arial, sans-serif">Designing scalable digital products with product-level polish.</text>
+  <rect x="130" y="452" width="212" height="54" rx="27" fill="#3B82F6"/>
+  <text x="176" y="487" fill="white" font-size="24" font-family="Arial, sans-serif">Portfolio</text>
+</svg>

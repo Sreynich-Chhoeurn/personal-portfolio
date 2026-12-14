@@ -1,0 +1,12 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="18" fill="#F8FCFF"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" stroke="#DDEBF2" stroke-width="2"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-3" fill="url(#brand-gradient)">SC</text>
+  <defs>
+    <linearGradient id="brand-gradient" x1="13" y1="18" x2="51" y2="47" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#11B39D"/>
+      <stop offset="0.52" stop-color="#4AC5B2"/>
+      <stop offset="1" stop-color="#2877E5"/>
+    </linearGradient>
+  </defs>
+</svg>
